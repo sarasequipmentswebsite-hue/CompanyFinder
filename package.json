@@ -1,0 +1,9 @@
+{
+  "name": "webscrapper-contact-finder",
+  "version": "1.0.0",
+  "description": "Website to search public company contact details",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
